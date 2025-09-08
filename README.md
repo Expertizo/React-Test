@@ -10,7 +10,6 @@ Quizes are common feature of our student-facing apps.
 
 Using the following wireframes, build a quiz interface. The questions are all in [questions.json]
 <img width="1366" height="647" alt="Question Counter" src="https://github.com/user-attachments/assets/db46e0d6-48ca-4fcf-915a-6ceaacec0e47" />
-Demo Project: https://react-quiz-app-mu-five.vercel.app
 
 ## Instructions
 
